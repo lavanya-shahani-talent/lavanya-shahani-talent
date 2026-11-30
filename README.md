@@ -1,68 +1,86 @@
-# Hi, I'm Lavanya Shahani! 👋
+# Lavanya Shahani
 
-### Talent Acquisition Strategist | AI & Recruiting Innovation | Technical Talent & Workforce Intelligence
+### Principal Technical & GTM Recruiter | Strategic Talent Advisor | AI-Enabled Recruiting
 
-I bring together **10+ years of talent acquisition experience, technical recruiting expertise, and a passion for AI-powered innovation.**
+**Building high-performing teams. Solving complex hiring challenges. Scaling talent through technology, data and strategy.**
 
-My work sits at the intersection of people, technology, data, and business strategy. I partner with technology leaders to build high-performing engineering organizations and explore how AI and automation can make recruiting smarter, faster, and more effective.
+[Connect on LinkedIn](https://www.linkedin.com/in/lavanyashahani)
 
-I'm particularly interested in building practical AI solutions, experimenting with automation, and using data to solve real-world talent acquisition challenges.
+## About me
 
-## 🚀 My Areas of Focus
+I bring 10+ years of talent acquisition experience across high-growth technology organizations, combining deep technical recruiting expertise with the versatility to support hiring across the entire business.
 
-- **AI & Recruiting Innovation:** AI agents, recruiting automation, workflow optimization, and AI-assisted talent acquisition.
-- **Technical Talent Strategy:** AI/ML, Software Engineering, Infrastructure, Cybersecurity, SRE, and Product.
-- **Talent Intelligence:** Market mapping, talent research, sourcing strategies, and competitive intelligence.
-- **People Analytics:** Recruiting funnel metrics, workforce insights, and data-driven decision-making.
-- **Global Workforce Strategy:** Engineering organization design and international team expansion.
-- **Technology & Automation:** Exploring practical applications of ChatGPT, Claude, Gemini, Lovable, and Superblocks.
+My experience spans senior, staff, principal and leadership hiring across AI/ML, software engineering, developer experience, infrastructure, cybersecurity, security and product, as well as go-to-market (GTM), sales, solutions engineering, marketing, HR, finance and G&A.
 
-## 📊 Career Highlights
+As a strategic utility recruiter and talent advisor, I partner with executives and hiring managers to translate evolving business priorities into actionable hiring strategies, build teams from zero to one, and improve recruiting outcomes through market intelligence, analytics and AI.
 
-- Delivered 151 hires against a goal of 96 at Okta (+57%).
-- Helped scale engineering organizations across the US, Canada, India, and Mexico.
-- Supported India engineering expansion, achieving 98% of the SRE hiring target ahead of plan.
-- Maintained 100% Hiring Manager NPS at Okta.
-- Exceeded diversity hiring goals by more than 132%.
-- Built and shared AI-powered recruiting workflow solutions at Amplitude.
+## Career impact
 
-## 🧪 My Project Portfolio
+| Achievement | Impact |
+| --- | --- |
+| Hiring delivery at Okta | 151 hires against a target of 96 over three years — 57% above target |
+| Stakeholder satisfaction | 100% Hiring Manager NPS, quarter over quarter |
+| Cross-functional agility | Selected as one of six members of Okta's Tiger Recruiting Team |
+| Global expansion | Engineering hiring across the US, Canada, India and Mexico |
+| Solutions Engineering | 38 hires across four new teams in three quarters |
+| Inclusive hiring | Exceeded diversity hiring goals by 132%+ (as reported in career records) |
 
-I'm building a collection of practical projects exploring the intersection of AI, recruiting, automation, and analytics.
+## What I bring to a growing organization
 
-Planned projects include:
-- AI Recruiting Assistant
-- Talent Sourcing & Market Intelligence Toolkit
-- Recruiting Analytics Dashboard
-- Technical Skills Intelligence
-- Global Workforce Planning
-- AI Productivity & Automation Toolkit
+| Technical & Product | GTM & Enterprise |
+| --- | --- |
+| AI/ML and software engineering | Sales and Solutions Engineering |
+| Infrastructure, SRE and DevX | Product Marketing and Growth Marketing |
+| Cybersecurity and identity | HR, Finance and G&A |
+| Product and technical leadership | Cross-functional and executive hiring |
 
-Projects will include documentation, practical examples, and demonstrations using sample data.
+**Strategic capabilities:** workforce planning, market mapping, talent calibration, executive partnership, compensation alignment, complex offer negotiation, structured interviewing, inclusive hiring and global team scaling.
 
-## 🛠️ Technologies & Tools
+## AI & recruiting transformation
 
-**AI & Automation:** ChatGPT, Claude, Gemini, Lovable, Superblocks
+At Amplitude, I built and integrated AI agents using Claude, ChatGPT, Lovable and Superblocks to streamline recruiting workflows and shared solutions across the organization to expand adoption.
 
-**Analytics:** Tableau, Excel, Data Visualization
+- Contributed to Greenhouse-to-Ashby migration through user acceptance testing (UAT).
+- Partnered with engineering hiring managers to identify technical assessment gaps and support CodeSignal implementation and adoption, including evaluating readiness to work with AI.
+- Developed targeted sourcing strategies for specialized AI, engineering, product and marketing searches.
+- Partnered with HRBPs, Finance and Compensation on competitive offers, internal mobility and pay equity.
 
-**Recruiting Technology:** Ashby, Greenhouse, LinkedIn Recruiter, GEM, HireEZ, Findem
+At Okta, I combined recruiting analytics, market intelligence and cross-functional execution to scale engineering and Solutions Engineering teams across international markets.
 
-**Learning & Development:** GitHub, Git, Markdown, AI-assisted prototyping
+## Portfolio roadmap
 
-## 💡 What I'm Exploring
+This GitHub portfolio is being developed as a collection of original, practical demonstrations of my recruiting and AI capabilities.
 
-- Practical applications of generative AI.
-- Building AI agents and intelligent workflows.
-- The future of technical recruiting.
-- Data-driven talent intelligence.
-- Automation and productivity.
-- The relationship between emerging technology and workforce strategy.
+| Planned project | What it will demonstrate |
+| --- | --- |
+| AI Recruiting Agent Toolkit | Intake, sourcing, outreach and human-reviewed AI workflows |
+| Talent Acquisition Analytics | Funnel conversion, hiring velocity, capacity and offer acceptance |
+| Technical Recruiting Playbook | AI/ML, DevX, infrastructure, security and engineering talent strategy |
+| GTM & Enterprise Recruiting Playbook | Sales, Solutions Engineering, marketing and cross-functional hiring |
+| Global Talent Scaling | Zero-to-one team building, location strategy and workforce planning |
+| Recruiting Operations & AI Transformation | ATS migration, UAT, structured assessments and responsible AI adoption |
 
-## 🤝 Let's Connect
+These are planned portfolio projects, not claims of currently published software. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
 
-I'm always interested in connecting with people working across AI, technology, talent acquisition, and innovation.
+## Tools & technologies
 
-**LinkedIn:** [Lavanya Shahani](https://www.linkedin.com/in/lavanyashahani)
+- **AI and prototyping:** Claude, ChatGPT, Gemini, Lovable, Superblocks
+- **Recruiting systems:** Ashby, Greenhouse, LinkedIn Recruiter, GEM, HireEZ, Findem
+- **Analytics and intelligence:** Tableau, LinkedIn Insights, recruiting funnel analytics
+- **Portfolio development:** GitHub, Markdown and AI-assisted prototyping
 
-*Connecting great talent, emerging technology, and innovative ideas.*
+## Leadership & recognition
+
+- Board member, trubel&co — equitable career pathways and talent development.
+- Okta FY25 Talent Acquisition Customer Satisfaction Award.
+- Multiple Okta Values Awards.
+- Women at Okta ERG Partnership Committee elected leader.
+- Okta Racial Equity Philanthropy Fellowship and 2025 Oktane Ambassador.
+
+## Let's connect
+
+I'm interested in building high-performing organizations and bringing practical AI innovation to talent acquisition, particularly in startups and growth-stage technology companies.
+
+[LinkedIn — Lavanya Shahani](https://www.linkedin.com/in/lavanyashahani)
+
+*Human-centered recruiting. Business-driven strategy. Practical AI innovation.*
