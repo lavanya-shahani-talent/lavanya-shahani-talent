@@ -51,6 +51,12 @@ At Okta, I combined recruiting analytics, market intelligence and cross-function
 
 [Explore the AI-ready recruiting toolkit](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/talent-studio) — an interactive browser-based prototype with six recruiting workflows, deterministic local generators and optional AI prompt export. **[Launch the live application](https://lavanya-shahani-talent.github.io/lavanyashahani/talent-studio/)** · No API key required.
 
+## Featured project: Talent Intelligence Dashboard
+
+[Launch the dashboard](https://lavanya-shahani-talent.github.io/lavanyashahani/talent-analytics/) · [Source and documentation](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/talent-analytics)
+
+Interactive synthetic hiring analytics, funnel conversion, Technical versus GTM comparisons, CSV export and capacity scenario planning.
+
 ## Portfolio roadmap
 
 This GitHub portfolio is being developed as a collection of original, practical demonstrations of my recruiting and AI capabilities.
@@ -58,13 +64,13 @@ This GitHub portfolio is being developed as a collection of original, practical 
 | Planned project | What it will demonstrate |
 | --- | --- |
 | AI Recruiting Agent Toolkit (prototype published) | Intake, sourcing, outreach and human-reviewed AI workflows |
-| Talent Acquisition Analytics | Funnel conversion, hiring velocity, capacity and offer acceptance |
+| Talent Acquisition Analytics (prototype published) | Funnel conversion, hiring velocity, capacity and offer acceptance |
 | Technical Recruiting Playbook | AI/ML, DevX, infrastructure, security and engineering talent strategy |
 | GTM & Enterprise Recruiting Playbook | Sales, Solutions Engineering, marketing and cross-functional hiring |
 | Global Talent Scaling | Zero-to-one team building, location strategy and workforce planning |
 | Recruiting Operations & AI Transformation | ATS migration, UAT, structured assessments and responsible AI adoption |
 
-Except for the published Talent Studio prototype, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
+Except for the published Talent Studio and Talent Intelligence Dashboard prototypes, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
 
 ## Tools & technologies
 
