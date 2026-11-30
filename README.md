@@ -69,6 +69,12 @@ Eight interactive technical recruiting guides, configurable Boolean searches, hi
 
 Eight cross-functional recruiting guides with company-stage calibration, Boolean sourcing, interview planning and hiring brief export.
 
+## Featured project: Global Workforce Strategy Hub
+
+[Launch the hub](https://lavanya-shahani-talent.github.io/lavanyashahani/global-workforce/) · [Source and documentation](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/global-workforce)
+
+Interactive fictional workforce cost scenarios, international expansion readiness, hiring capacity and executive workforce briefs.
+
 ## Portfolio roadmap
 
 This GitHub portfolio is being developed as a collection of original, practical demonstrations of my recruiting and AI capabilities.
@@ -82,7 +88,7 @@ This GitHub portfolio is being developed as a collection of original, practical 
 | Global Talent Scaling | Zero-to-one team building, location strategy and workforce planning |
 | Recruiting Operations & AI Transformation | ATS migration, UAT, structured assessments and responsible AI adoption |
 
-Except for the four published prototypes featured above, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
+Except for the five published prototypes featured above, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
 
 ## Tools & technologies
 
