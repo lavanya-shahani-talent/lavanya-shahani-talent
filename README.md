@@ -49,7 +49,7 @@ At Okta, I combined recruiting analytics, market intelligence and cross-function
 
 ## Featured project: Talent Studio
 
-[Explore the AI-ready recruiting toolkit](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/talent-studio) — an interactive browser-based prototype with six recruiting workflows, deterministic local generators and optional AI prompt export. Download the HTML to run locally. No API key required.
+[Explore the AI-ready recruiting toolkit](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/talent-studio) — an interactive browser-based prototype with six recruiting workflows, deterministic local generators and optional AI prompt export. **[Launch the live application](https://lavanya-shahani-talent.github.io/lavanyashahani/talent-studio/)** · No API key required.
 
 ## Portfolio roadmap
 
