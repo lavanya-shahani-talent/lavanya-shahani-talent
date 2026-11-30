@@ -63,6 +63,12 @@ Interactive synthetic hiring analytics, funnel conversion, Technical versus GTM 
 
 Eight interactive technical recruiting guides, configurable Boolean searches, hiring briefs and technical glossary.
 
+## Featured project: GTM & Enterprise Recruiting Hub
+
+[Launch the hub](https://lavanya-shahani-talent.github.io/lavanyashahani/gtm-talent/) · [Source and documentation](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/gtm-talent)
+
+Eight cross-functional recruiting guides with company-stage calibration, Boolean sourcing, interview planning and hiring brief export.
+
 ## Portfolio roadmap
 
 This GitHub portfolio is being developed as a collection of original, practical demonstrations of my recruiting and AI capabilities.
@@ -72,11 +78,11 @@ This GitHub portfolio is being developed as a collection of original, practical 
 | AI Recruiting Agent Toolkit (prototype published) | Intake, sourcing, outreach and human-reviewed AI workflows |
 | Talent Acquisition Analytics (prototype published) | Funnel conversion, hiring velocity, capacity and offer acceptance |
 | Technical Recruiting Playbook (prototype published) | AI/ML, DevX, infrastructure, security and engineering talent strategy |
-| GTM & Enterprise Recruiting Playbook | Sales, Solutions Engineering, marketing and cross-functional hiring |
+| GTM & Enterprise Recruiting Playbook (prototype published) | Sales, Solutions Engineering, marketing and cross-functional hiring |
 | Global Talent Scaling | Zero-to-one team building, location strategy and workforce planning |
 | Recruiting Operations & AI Transformation | ATS migration, UAT, structured assessments and responsible AI adoption |
 
-Except for the three published prototypes featured above, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
+Except for the four published prototypes featured above, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
 
 ## Tools & technologies
 
