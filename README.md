@@ -47,20 +47,24 @@ At Amplitude, I built and integrated AI agents using Claude, ChatGPT, Lovable an
 
 At Okta, I combined recruiting analytics, market intelligence and cross-functional execution to scale engineering and Solutions Engineering teams across international markets.
 
+## Featured project: Talent Studio
+
+[Explore the AI-ready recruiting toolkit](https://github.com/lavanya-shahani-talent/lavanyashahani/tree/main/talent-studio) — an interactive browser-based prototype with six recruiting workflows, deterministic local generators and optional AI prompt export. Download the HTML to run locally. No API key required.
+
 ## Portfolio roadmap
 
 This GitHub portfolio is being developed as a collection of original, practical demonstrations of my recruiting and AI capabilities.
 
 | Planned project | What it will demonstrate |
 | --- | --- |
-| AI Recruiting Agent Toolkit | Intake, sourcing, outreach and human-reviewed AI workflows |
+| AI Recruiting Agent Toolkit (prototype published) | Intake, sourcing, outreach and human-reviewed AI workflows |
 | Talent Acquisition Analytics | Funnel conversion, hiring velocity, capacity and offer acceptance |
 | Technical Recruiting Playbook | AI/ML, DevX, infrastructure, security and engineering talent strategy |
 | GTM & Enterprise Recruiting Playbook | Sales, Solutions Engineering, marketing and cross-functional hiring |
 | Global Talent Scaling | Zero-to-one team building, location strategy and workforce planning |
 | Recruiting Operations & AI Transformation | ATS migration, UAT, structured assessments and responsible AI adoption |
 
-These are planned portfolio projects, not claims of currently published software. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
+Except for the published Talent Studio prototype, these are planned portfolio projects. Demonstrations will use original frameworks, synthetic data and anonymized examples, without proprietary employer materials or candidate information.
 
 ## Tools & technologies
 
